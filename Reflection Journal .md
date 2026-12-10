@@ -16,3 +16,5 @@ Elda's Entry:
 
 
 
+In this project, I fixed the issue from my midterm feedback by applying SMOTENC before one-hot encoding instead of after it, so it no longer touched the dummy columns. Along the way, I learned that preparing the data carefully is a big part of building a good machine learning model. I practiced splitting the dataset into training, validation, and test sets, which let me train and evaluate my models fairly. I also saw how handling missing values, engineering features, scaling, encoding, and balancing classes all change the data. Training several classifiers and comparing their accuracy, precision, recall, and F1-score helped me understand how each model performed across the risk groups. Finally, I created a PowerPoint presentation to explain the project, my preprocessing steps, and the results.
+
